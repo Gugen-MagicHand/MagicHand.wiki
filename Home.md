@@ -23,3 +23,6 @@ Welcome to the MagicHand wiki!
 * Source/Lib 本デバイスで使用されるライブラリが入れられます
 * Source/LibTest ライブラリのテストコードが入れられます
 * Souce/MagicHand 本デバイスのメインコードが入れられます.
+
+# [GUGEN2017](https://gugen.jp/)
+* **応募締め切りは11/24(金)** 目指せ賞！！
