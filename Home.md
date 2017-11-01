@@ -50,7 +50,7 @@ Welcome to the MagicHand wiki!
 
 使用中
 
-* OS: 4kbyte
+* OS: 4 kbyte
 * Sketcher: 32 x 4 = 128 byte
 * CanvasQueue: 8 x 10 = 80 byte
 
