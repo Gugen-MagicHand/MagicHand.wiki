@@ -23,7 +23,7 @@ Welcome to the MagicHand wiki!
 
     プログラムコードが入れられます
 
-* Source/Lib
+* Source/MagicHand/Lib
 
     本デバイスで使用されるライブラリが入れられます. 
     __必ず, 最新版のライブラリを入れてください.__
