@@ -31,6 +31,8 @@ Welcome to the MagicHand wiki!
 * Source/LibTest
 
     ライブラリのテストコードが入れられます
+    ライブラリの動作確認用です.
+    最新のライブラリ状態にする必要はありません.
 
 * Souce/MagicHand
 
