@@ -40,3 +40,17 @@ Welcome to the MagicHand wiki!
 
 # [GUGEN2017](https://gugen.jp/)
 * **応募締め切りは11/24(金)** 目指せ賞！！
+
+
+# メモリの使用状況
+
+## RAM
+
+全メモリ 8k
+
+使用中
+
+* Sketcher: 32 x 4 = 128 byte
+* CanvasQueue: 8 x 10 = 80 byte
+
+    
