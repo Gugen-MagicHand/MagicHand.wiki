@@ -20,7 +20,7 @@ Welcome to the MagicHand wiki!
 
 # フォルダの役割について:
 * Source プログラムコードが入れられます
-* Source/Lib 本デバイスで使用されるライブラリが入れられます
+* Source/Lib 本デバイスで使用されるライブラリが入れられます. 必ず, 最新版のライブラリを入れてください.
 * Source/LibTest ライブラリのテストコードが入れられます
 * Souce/MagicHand 本デバイスのメインコードが入れられます.
 
