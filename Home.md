@@ -54,4 +54,17 @@ Welcome to the MagicHand wiki!
 * Sketcher: 32 x 4 = 128 byte
 * CanvasQueue: 8 x 10 = 80 byte
 
+# タスク一覧
+
+* TrackBallRightRotationTask
+* TrackBallLeftRotationTask
+* TrackBallUpRotationTask
+* TrackBallDownRotationTask
+
+* SketchCanvasFromTrackBallTask
+* DiscriminatorTask
+* CaluculateAndOutputTask
+
+# セマフォ一覧
+
     
