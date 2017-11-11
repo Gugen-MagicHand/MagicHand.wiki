@@ -53,6 +53,7 @@ Welcome to the MagicHand wiki!
 * OS: 4 kbyte
 * Sketcher: 32 x 4 = 128 byte
 * CanvasQueue: 8 x 10 = 80 byte
+* StrokeDiscriminator: 15 x 15 x 4 + 36 x 4 = 1044 byte
 
 # タスク一覧
 
