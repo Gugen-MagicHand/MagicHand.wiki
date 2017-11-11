@@ -68,4 +68,11 @@ Welcome to the MagicHand wiki!
 
 # セマフォ一覧
 
+* tracBallLeftRotationSem
+* trackBallRigthRotationSem
+* trackBallUpRotationSem
+* trackBallDownRotationSem
+
+* canvasQueueSem
+* strokeQueueSem
     
